@@ -1,0 +1,14 @@
+{
+  "name": "ai-poa-demo",
+  "version": "1.0.0",
+  "description": "AI Passport Power of Attorney — a delegation passport for AI agents",
+  "main": "demo.js",
+  "scripts": {
+    "demo": "node --env-file=.env demo.js",
+    "demo-agent": "node --env-file=.env demo-groq.js",
+    "demo-chain": "node demo-chain.js",
+    "web": "node --env-file=.env server.js"
+  },
+
+  "license": "MIT"
+}
